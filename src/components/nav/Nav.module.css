@@ -1,0 +1,14 @@
+.contenedorNav{
+    display: flex;
+    flex-direction: row;
+    justify-content:end; 
+    align-items:center;
+    gap: 25rem;
+    margin-right: 10rem;
+    font-size: 2rem;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+
+
+}
